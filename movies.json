@@ -1,12 +1,5 @@
 {
-  "announcements": [
-    {
-      "title": "Cinema Hiatus",
-      "message": "Cinema Nickie will be on hiatus for the next few months. All planned showings have been cancelled and will resume in the near future. Contact host for inquiries.",
-      "expires": "2026-12-01",
-      "icon": "cone"
-    }
-  ],
+  "announcements": [],
   "schedule": [
     {
       "date": "2023-12-18",
@@ -1352,27 +1345,17 @@
       "date": "2026-02-02",
       "movies": [
         {
-          "title": "A Trip to the Moon",
-          "year": "1902-06-15",
-          "poster": "https://image.tmdb.org/t/p/w500/9o0v5LLFk51nyTBHZSre6OB37n2.jpg",
+          "title": "The Red Balloon",
+          "year": "1956-08-24",
+          "poster": "https://image.tmdb.org/t/p/w500/3XrEggEOEnKGi8hTOau44vcvbmV.jpg",
           "genres": [
-            "Adventure",
-            "Science Fiction",
+            "Comedy",
+            "Drama",
+            "Family",
             "Fantasy"
           ],
-          "overview": "Professor Barbenfouillis and five of his colleagues from the Academy of Astronomy travel to the Moon aboard a rocket propelled by a giant cannon. Once on the lunar surface, the bold explorers face the many perils hidden in the caves of the mysterious planet.",
+          "overview": "A young boy discovers a stray balloon, which seems to have a mind of its own, on the streets of Paris. The two become inseparable, yet the world\u2019s harsh realities finally interfere.",
           "rating": 2.2,
-          "notes": null
-        },
-        {
-          "title": "Tale of Tales",
-          "year": "1979-01-05",
-          "poster": "https://image.tmdb.org/t/p/w500/7gWBy9z4JrkDPSfG5VbjWbbgvxk.jpg",
-          "genres": [
-            "Animation"
-          ],
-          "overview": "Distant, well-worn memories of childhood are inhabited by a little gray wolf. Through astonishing imagery, the memory of all of Russia is depicted.",
-          "rating": 3.1,
           "notes": null
         },
         {
@@ -1388,16 +1371,26 @@
           "notes": null
         },
         {
-          "title": "The Red Balloon",
-          "year": "1956-08-24",
-          "poster": "https://image.tmdb.org/t/p/w500/3XrEggEOEnKGi8hTOau44vcvbmV.jpg",
+          "title": "Tale of Tales",
+          "year": "1979-01-05",
+          "poster": "https://image.tmdb.org/t/p/w500/7gWBy9z4JrkDPSfG5VbjWbbgvxk.jpg",
           "genres": [
-            "Comedy",
-            "Drama",
-            "Family",
+            "Animation"
+          ],
+          "overview": "Distant, well-worn memories of childhood are inhabited by a little gray wolf. Through astonishing imagery, the memory of all of Russia is depicted.",
+          "rating": 3.1,
+          "notes": null
+        },
+        {
+          "title": "A Trip to the Moon",
+          "year": "1902-06-15",
+          "poster": "https://image.tmdb.org/t/p/w500/9o0v5LLFk51nyTBHZSre6OB37n2.jpg",
+          "genres": [
+            "Adventure",
+            "Science Fiction",
             "Fantasy"
           ],
-          "overview": "A young boy discovers a stray balloon, which seems to have a mind of its own, on the streets of Paris. The two become inseparable, yet the world\u2019s harsh realities finally interfere.",
+          "overview": "Professor Barbenfouillis and five of his colleagues from the Academy of Astronomy travel to the Moon aboard a rocket propelled by a giant cannon. Once on the lunar surface, the bold explorers face the many perils hidden in the caves of the mysterious planet.",
           "rating": 2.2,
           "notes": null
         }
@@ -1592,6 +1585,91 @@
             "Family"
           ],
           "overview": "While the Second World War rages, the teenage Mahito, haunted by his mother's tragic death, is relocated from Tokyo to the serene rural home of his new stepmother Natsuko, a woman who bears a striking resemblance to the boy's mother. As he tries to adjust, this strange new world grows even stranger following the appearance of a persistent gray heron, who perplexes and bedevils Mahito, dubbing him the \"long-awaited one.\"",
+          "rating": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "movies": [
+        {
+          "title": "Perfect Days",
+          "year": "2023-11-10",
+          "poster": "https://image.tmdb.org/t/p/w500/tvUHVSTJV9ITON3oyHaWp7oaAc8.jpg",
+          "genres": [
+            "Drama"
+          ],
+          "overview": "Hirayama is content with his life as a toilet cleaner in Tokyo. Outside of his structured routine, he cherishes music on cassette tapes, books, and taking photos of trees. Through unexpected encounters, he reflects on finding beauty in the world.",
+          "rating": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "movies": [
+        {
+          "title": "Isle of Dogs",
+          "year": "2018-03-23",
+          "poster": "https://image.tmdb.org/t/p/w500/c0nUX6Q1ZB0P2t1Jo6EeFSVnOGQ.jpg",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Animation"
+          ],
+          "overview": "In the future, an outbreak of canine flu leads the mayor of a Japanese city to banish all dogs to an island used as a garbage dump. The outcasts must soon embark on an epic journey when a 12-year-old boy arrives on the island to find his beloved pet.",
+          "rating": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "movies": [
+        {
+          "title": "KPop Demon Hunters",
+          "year": "2025-06-20",
+          "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+          "genres": [
+            "Fantasy",
+            "Music",
+            "Comedy",
+            "Animation"
+          ],
+          "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
+          "rating": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "date": "2027-02-08",
+      "movies": [
+        {
+          "title": "The Hateful Eight",
+          "year": "2015-12-25",
+          "poster": "https://image.tmdb.org/t/p/w500/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Western"
+          ],
+          "overview": "Bounty hunters seek shelter from a raging blizzard and get caught up in a plot of betrayal and deception.",
+          "rating": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "date": "2027-02-22",
+      "movies": [
+        {
+          "title": "La Bola Negra",
+          "year": "2025-01-23",
+          "poster": "https://www.themoviedb.org/t/p/w600_and_h900_face/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+          "genres": [],
+          "overview": "Sam Williams's video collage coils its way through the gallery across seven monitors rooted to the ground. The work is an assemblage of research material: footage from university labs and the archives of the Natural History Museum; records of Darwin's experiments with earthworms at Down House; images of worms in art and popular culture; and myriad other annelid imagery. Two choreographies move through all of this: one is a text that moves linguistically through soil horizons. The other is movement material showing tasks enacted by a lone performer working with rope. The body casts, crawls and turns, flattening and coiling, continuously without acknowledgement. This is an experiment in embodying the worm as an image - in exploring softness, resilience strength and hidden labour.",
           "rating": null,
           "notes": null
         }
